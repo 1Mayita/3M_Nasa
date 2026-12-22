@@ -74531,3 +74531,6 @@ date,lat,lon,modis_n,viirs_n,harm_n,source
 2026-12-17,-18.55,-64.99,0,1,1.089,viirs_noaa20_scaled
 2026-12-18,-17.77,-64.95,0,1,1.089,viirs_noaa20_scaled
 2026-12-20,-16.85,-66.99,0,1,1.089,viirs_noaa20_scaled
+2026-12-21,-17.79,-65.07,0,1,1.089,viirs_noaa20_scaled
+2026-12-21,-17.77,-65.07,0,1,1.089,viirs_noaa20_scaled
+2026-12-21,-16.57,-65.45,0,1,1.089,viirs_noaa20_scaled
