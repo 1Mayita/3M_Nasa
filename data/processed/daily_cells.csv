@@ -74560,3 +74560,8 @@ date,lat,lon,modis_n,viirs_n,harm_n,source
 2026-12-24,-16.71,-65.23,0,1,1.089,viirs_noaa20_scaled
 2026-12-24,-16.69,-65.21,0,2,2.177,viirs_noaa20_scaled
 2026-12-24,-16.55,-65.27,0,1,1.089,viirs_noaa20_scaled
+2026-12-25,-17.65,-66.33,0,1,1.089,viirs_noaa20_scaled
+2026-12-25,-17.31,-64.27,0,1,1.089,viirs_noaa20_scaled
+2026-12-25,-17.07,-64.61,0,1,1.089,viirs_noaa20_scaled
+2026-12-25,-16.61,-65.03,0,1,1.089,viirs_noaa20_scaled
+2026-12-26,-17.33,-66.33,0,1,1.089,viirs_noaa20_scaled
