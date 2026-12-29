@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-28T21:50",
+  "version": "2026-12-29T19:23",
   "is_sample": false,
   "cell_size_deg": 0.02,
   "bbox": [
@@ -12,7 +12,7 @@
   "output_area": "Departamento de Cochabamba (zona 'depto' + margen)",
   "viirs_start": "2012-01-20",
   "snpp_end": "2026-11-01",
-  "modis_end": "2026-12-28",
+  "modis_end": "2026-12-29",
   "aqua_start": "2002-07-04",
   "noaa20_start": "2018-04-01",
   "date_min": "2000-11-19",
@@ -87,9 +87,9 @@
     "min_detections": 5
   },
   "n_detections": {
-    "modis": 1782411,
+    "modis": 1782420,
     "snpp": 3715771,
-    "noaa20": 2890030
+    "noaa20": 2890096
   },
   "filters": {
     "modis_min_confidence": 30,
