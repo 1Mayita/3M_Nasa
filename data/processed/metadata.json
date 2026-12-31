@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-30T23:08",
+  "version": "2026-12-31T19:15",
   "is_sample": false,
   "cell_size_deg": 0.02,
   "bbox": [
@@ -87,9 +87,9 @@
     "min_detections": 5
   },
   "n_detections": {
-    "modis": 1782461,
+    "modis": 1782487,
     "snpp": 3715771,
-    "noaa20": 2890341
+    "noaa20": 2890362
   },
   "filters": {
     "modis_min_confidence": 30,
