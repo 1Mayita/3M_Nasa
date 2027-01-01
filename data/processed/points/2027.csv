@@ -1,0 +1,2 @@
+sensor,platform,latitude,longitude,acq_date,acq_time,confidence,frp,daynight
+VIIRS,NOAA20,-18.12115,-64.82541,2027-01-01,0552,n,0.62,N
